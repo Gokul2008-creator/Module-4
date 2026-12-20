@@ -30,33 +30,27 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
+```
+# Define a dictionary with key-value pairs
+my_dict = {"banana": "yellow", "apple": "red", "grape": "purple", "kiwi": "green"}
 
+# Sort by Keys (alphabetically)
+sorted_by_keys = dict(sorted(my_dict.items()))
 
-[Question-3.py](Question-3.py)
+# Sort by Values (alphabetically)
+sorted_by_values = dict(sorted(my_dict.items(), key=lambda item: item[1]))
 
-```python
-dictionary = {
-    'banana': 'yellow',
-    'apple': 'red',
-    'grape': 'purple',
-    'kiwi': 'green'
-}
-
-sorted_by_keys = dict(sorted(dictionary.items()))
-sorted_by_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
-
-print("Original Dictionary:", dictionary)
+# Display the original and sorted dictionaries
+print("Original Dictionary:", my_dict)
 print("Sorted by Keys:", sorted_by_keys)
 print("Sorted by Values:", sorted_by_values)
 ```
-
 ## Sample Output
-
-
-![Question-3 Output](screenshots/Question-3.png)
-
+```
+Original Dictionary: {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'kiwi': 'green'}
+Sorted by Keys: {'apple': 'red', 'banana': 'yellow', 'grape': 'purple', 'kiwi': 'green'}
+Sorted by Values: {'kiwi': 'green', 'grape': 'purple', 'apple': 'red', 'banana': 'yellow'}
+```
 ## Result
 
-
-
-Thus, the Python program was written, executed, and the output was verified successfully.
+Successfully Solved
