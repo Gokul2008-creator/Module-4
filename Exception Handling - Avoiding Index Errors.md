@@ -11,25 +11,21 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-
-
-[Question-4.py](Question-4.py)
-
-```python
-list1 = [10, 20, 30, 40]
+```
+# Define a list with some integer elements
+list1 = [10, 20, 30, 40, 50]
 
 try:
-    print("Element at index 5:", list1[5])
+  # Attempt to access an index that is out of range
+  element = list1[5]
+  print("Element at index 5:", element)
 except IndexError:
-    print("You're out of list range")
+  # Catch the error and print a custom message
+  print("You're out of list range")
 ```
-
 ## Output
-
-
-![Question-4 Output](screenshots/Question-4.png)
-
+```
+You're out of list range
+```
 ## Result
-
-
-Thus, the Python program was written, executed, and the output was verified successfully.
+Successfully solved
