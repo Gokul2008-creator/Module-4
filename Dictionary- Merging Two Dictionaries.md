@@ -10,31 +10,27 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
-
-
-[Question-2.py](Question-2.py)
-
-```python
-dict1 = {'a': 1, 'b': 2}
-dict2 = {'b': 3, 'c': 4}
-
-
+```
 def merge(d1, d2):
-    return {**d1, **d2}
+  merged_dict = {**d1, **d2}
+  return merged_dict
 
 
-merged = merge(dict1, dict2)
-print("Dictionary 1:", dict1)
-print("Dictionary 2:", dict2)
-print("Merged Dictionary:", merged)
+# Define two dictionaries with some key-value pairs
+dict1 = {"a": 1, "b": 2, "c": 3}
+dict2 = {"c": 30, "d": 4, "e": 5}
+
+# Call the merge() function and print the merged dictionary
+result = merge(dict1, dict2)
+print("Merged Dictionary:", result)
 ```
 
 ## Output
+```
+Merged Dictionary: {'a': 1, 'b': 2, 'c': 30, 'd': 4, 'e': 5}
 
-
-![Question-2 Output](screenshots/Question-2.png)
+```
 
 ## Result
 
-
-Thus, the Python program was written, executed, and the output was verified successfully.
+Successfully Solved
